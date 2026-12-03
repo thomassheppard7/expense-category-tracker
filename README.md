@@ -10,3 +10,5 @@ A simple tool for organizing expenses by category.
 
 ## Purpose
 To help users understand spending habits.
+## Usage
+Organize expenses into categories and review the spending in each category.
