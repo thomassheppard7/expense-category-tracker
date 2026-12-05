@@ -12,3 +12,5 @@ A simple tool for organizing expenses by category.
 To help users understand spending habits.
 ## Usage
 Organize expenses into categories and review the spending in each category.
+## Project Goals
+Improve understanding of categorized personal expenses.
