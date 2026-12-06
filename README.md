@@ -14,3 +14,6 @@ To help users understand spending habits.
 Organize expenses into categories and review the spending in each category.
 ## Project Goals
 Improve understanding of categorized personal expenses.
+## Key Benefits
+- Organized spending categories
+- Clear expense summaries
