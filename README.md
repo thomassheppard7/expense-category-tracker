@@ -17,3 +17,5 @@ Improve understanding of categorized personal expenses.
 ## Key Benefits
 - Organized spending categories
 - Clear expense summaries
+## Future Improvements
+- Add category-based spending charts.
