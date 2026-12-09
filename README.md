@@ -19,3 +19,5 @@ Improve understanding of categorized personal expenses.
 - Clear expense summaries
 ## Future Improvements
 - Add category-based spending charts.
+## Usage Tips
+Use consistent categories for expense records.
