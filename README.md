@@ -21,3 +21,5 @@ Improve understanding of categorized personal expenses.
 - Add category-based spending charts.
 ## Usage Tips
 Use consistent categories for expense records.
+## Maintenance Notes
+Review expense category calculation logic.
